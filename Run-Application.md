@@ -1,5 +1,3 @@
-## How To Run Your Application
-
 ```
 python main.py --port=8080 --env=PRODUCTION
 ```
