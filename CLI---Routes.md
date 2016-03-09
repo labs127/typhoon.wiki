@@ -1,5 +1,3 @@
-## Routes CLI
-
 Used to list of all registered routes from all apps.
 
 Command line :
