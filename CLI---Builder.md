@@ -1,5 +1,3 @@
-## Application Builder CLI
-
 Used to build your `app` skeleton structures.
 
 Command line :
