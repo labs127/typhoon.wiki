@@ -37,6 +37,8 @@ pip install -r requirements.txt
 
 After you have done, just look at the structure.  I'll try to create the structure as simple as possible.
 
+### Application Structures
+
 Current _Typhoon_ folder structures:
 
 ```
