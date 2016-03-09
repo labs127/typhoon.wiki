@@ -1,6 +1,3 @@
-How To Use
-===============
-
 ### CookieCutter
 
 You need to install [Cookiecutter](https://github.com/audreyr/cookiecutter) before using this template project.
