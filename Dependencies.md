@@ -1,5 +1,3 @@
-## Application Dependencies
-
 Just put your required dependencies in `requirements.txt` and use :
 
 ```
