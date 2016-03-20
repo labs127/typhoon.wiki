@@ -1,8 +1,10 @@
-Please look at more detail at `env.yml`.  Just use this file and add more environments such as:
+Please look at more detail at `env.sample`.  Just use this file and add more environments such as:
 
 - PRODUCTION
 - TESTING
 - STAGING
+
+**Note** : You need to copy `env.sample` to `.env` to run application.
 
 And set your configuration key and values based on environment.  Example:
 
