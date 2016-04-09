@@ -3,35 +3,19 @@ Current _Typhoon_ folder structures:
 ```
 .
 ├── apps
+│   ├── hello
+│   └── ping
 ├── assets
-├── builder.py
-├── env
-├── env.yml
+├── core
+│   └── exceptions
 ├── helpers
+│   └── cli
 ├── images
-├── LICENSE
-├── main.py
-├── README.md
-├── requirements.txt
-└── routes.py
+└── tests
+    └── core
 ```
 
 Put your apps in `apps` folder or just follow the `HelloApp` or `PingApp` as your guidance....and dont forget to use your imagination too :) .
-
-Current `apps` folder:
-
-```
-apps
-├── hello
-│   ├── __init__.py
-│   ├── routes.py
-├── ping
-│   ├── __init__.py
-│   ├── routes.py
-├── registry.py
-├── container.py
-├── __init__.py
-```
 
 Register your routes inside your application container.  You must create your own container class that inherit from
 `Container` abstract class, and define your routes and name there.
