@@ -32,7 +32,7 @@ We need to set tupple that consist of:
 2. Handler object
 3. HTTP Method (GET, POST, PUT, DELETE)
 
-You can add optional argument as your route name for the fourth parameter, like this:
+You can add optional argument as your route name to the fourth parameter, like this:
 
 ```
 routes = [(r"/hello", MainHandler, "GET", "get_hello")]
