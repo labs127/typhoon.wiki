@@ -9,3 +9,9 @@
 [?] Set redis as main session handler
 
 [?] Application unit tests
+
+**0.3.3**
+
+[?] Create abstraction for database engine
+
+[?] Implement Motor as main database engine
