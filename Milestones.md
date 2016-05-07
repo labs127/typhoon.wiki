@@ -24,6 +24,8 @@
 
 [?] Implement Motor as main database engine
 
+[?] Create Motor unit test
+
 **0.6.0**
 
 [?] Refactor routes
