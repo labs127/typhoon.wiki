@@ -33,3 +33,7 @@
 **0.6.0**
 
 [?] Refactor routes
+
+[?] Refactor cli apps - routes
+
+[?] Create routes unit tests
