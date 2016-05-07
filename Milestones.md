@@ -8,7 +8,7 @@
 
 [?] Set redis as main session handler
 
-[?] Application unit tests
+[?] Application integration tests
 
 
 **0.4.1**
@@ -22,11 +22,13 @@
 
 [?] Implement Motor as main database engine
 
-[?] Create Motor unit test
+[?] Create Motor integration test
 
 **0.5.1**
 
 [?] Create abstraction for database engine
+
+[?] Create database engine unit test
 
 **0.6.0**
 
