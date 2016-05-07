@@ -20,11 +20,13 @@
 
 **0.5.0**
 
-[?] Create abstraction for database engine
-
 [?] Implement Motor as main database engine
 
 [?] Create Motor unit test
+
+**0.5.1**
+
+[?] Create abstraction for database engine
 
 **0.6.0**
 
