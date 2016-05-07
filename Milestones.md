@@ -1,4 +1,4 @@
-**0.3.2**
+**0.4.0**
 
 [x] Create Session Handler
 
@@ -10,8 +10,20 @@
 
 [?] Application unit tests
 
-**0.3.3**
+
+**0.4.1**
+
+[?] Create Session abstraction handler
+
+[?] Create session handler unit test
+
+
+**0.5.0**
 
 [?] Create abstraction for database engine
 
 [?] Implement Motor as main database engine
+
+**0.6.0**
+
+[?] Refactor routes
