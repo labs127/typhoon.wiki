@@ -4,9 +4,9 @@
 
 [x] Create Base Request Handler
 
-[?] Create session configuration handler
+[x] Create session configuration handler
 
-[?] Set redis as main session handler
+[x] Set redis as main session handler
 
 [?] Application integration tests
 
