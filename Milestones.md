@@ -13,24 +13,12 @@
 
 **0.4.1**
 
-[?] Create Session abstraction handler
-
-[?] Create session handler unit test
-
-
-**0.5.0**
-
 [?] Implement Motor as main database engine
 
 [?] Create Motor integration test
 
-**0.5.1**
 
-[?] Create abstraction for database engine
-
-[?] Create database engine unit test
-
-**0.6.0**
+**0.5.0**
 
 [?] Refactor routes
 
