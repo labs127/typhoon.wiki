@@ -8,7 +8,11 @@
 
 [x] Set redis as main session handler
 
-[?] Application integration tests
+[?] Improve unit tests, use nose & coverage
+
+[?] Implement AsyncTestCase for unit test
+
+[?] Implement AsyncHTTPTestCase for integration test
 
 
 **0.4.1**
