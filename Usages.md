@@ -35,4 +35,4 @@ Install dependencies:
 pip install -r requirements.txt
 ```
 
-After you have done, just look at the structure.  I'll try to create the structure as simple as possible.
+After you have done, just look at the structure, and now you can use these structures for your project.
