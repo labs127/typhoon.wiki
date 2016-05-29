@@ -10,16 +10,16 @@
 
 [?] Improve unit tests, use nose & coverage
 
-[?] Implement AsyncTestCase for unit test
-
-[?] Implement AsyncHTTPTestCase for integration test
-
 
 **0.4.1**
 
 [?] Implement Motor as main database engine
 
 [?] Create Motor integration test
+
+[?] Implement AsyncTestCase for unit test
+
+[?] Implement AsyncHTTPTestCase for integration test
 
 
 **0.5.0**
