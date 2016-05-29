@@ -8,7 +8,7 @@
 
 [x] Set redis as main session handler
 
-[?] Improve unit tests, use nose & coverage
+[x] Improve unit tests, use nose & coverage
 
 
 **0.4.1**
