@@ -21,8 +21,14 @@
 
 [?] Implement AsyncHTTPTestCase for integration test
 
-
 **0.5.0**
+
+[?] Implement webargs
+
+[?] Change MotherNature with python-dotenv
+
+
+**0.5.1**
 
 [?] Refactor routes
 
