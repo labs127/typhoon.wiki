@@ -23,6 +23,12 @@
 
 [?] Refactor core settings for session and motor
 
+[?] Refactor routes
+
+[?] Refactor cli apps - routes
+
+[?] Create routes unit tests
+
 **0.5.0**
 
 [?] Implement webargs
@@ -30,12 +36,3 @@
 [?] Change MotherNature with python-dotenv
 
 [?] Implement tornado.queues.Queue
-
-
-**0.5.1**
-
-[?] Refactor routes
-
-[?] Refactor cli apps - routes
-
-[?] Create routes unit tests
