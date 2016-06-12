@@ -21,7 +21,7 @@
 
 **0.4.2**
 
-[?] Refactor core settings for session and motor
+[?] Refactor core settings
 
 [?] Refactor routes
 
