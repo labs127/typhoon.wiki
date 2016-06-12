@@ -13,19 +13,23 @@
 
 **0.4.1**
 
-[?] Implement Motor as main database engine
+[x] Implement Motor as main database engine
 
-[?] Create Motor integration test
+[x] Create Motor integration app
 
-[?] Implement AsyncTestCase for unit test
+[?] Implement AsyncHTTPTestCase for Motor integration test
 
-[?] Implement AsyncHTTPTestCase for integration test
+**0.4.2**
+
+[?] Refactor core settings for session and motor
 
 **0.5.0**
 
 [?] Implement webargs
 
 [?] Change MotherNature with python-dotenv
+
+[?] Implement tornado.queues.Queue
 
 
 **0.5.1**
