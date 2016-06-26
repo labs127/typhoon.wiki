@@ -17,13 +17,17 @@
 
 [x] Create Motor integration app
 
-[?] Implement AsyncHTTPTestCase for Motor integration test
+[?] Implement AsyncHTTPTestCase for Motor functional tests
 
 **0.4.2**
 
-[?] Refactor core settings
+[?] Change MotherNature with python-dotenv
+
+[?] Refactor core settings (including session & motor integration)
 
 [?] Refactor routes
+
+[?] Implement click.pocoo for cli apps
 
 [?] Refactor cli apps - routes
 
@@ -32,7 +36,5 @@
 **0.5.0**
 
 [?] Implement webargs
-
-[?] Change MotherNature with python-dotenv
 
 [?] Implement tornado.queues.Queue
