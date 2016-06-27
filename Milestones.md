@@ -17,7 +17,7 @@
 
 [x] Create Motor integration app
 
-[?] Implement AsyncHTTPTestCase for Motor functional tests
+[x] Implement AsyncHTTPTestCase for Motor functional tests
 
 **0.4.2**
 
