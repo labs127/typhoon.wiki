@@ -37,8 +37,6 @@
 
 [?] Refactor cli apps - routes
 
-[?] Create routes unit tests
-
 **0.5.0**
 
 [?] Implement webargs
