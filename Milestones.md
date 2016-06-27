@@ -10,7 +10,8 @@
 
 [x] Improve unit tests, use nose & coverage
 
-Released: May 29, 2016
+**Released: May 29, 2016**
+***
 
 **0.4.1**
 
@@ -20,7 +21,9 @@ Released: May 29, 2016
 
 [x] Implement AsyncHTTPTestCase for Motor functional tests
 
-Released: June 28, 2016
+**Released: June 28, 2016**
+
+***
 
 **0.4.2**
 
