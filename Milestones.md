@@ -37,6 +37,8 @@
 
 [?] Refactor cli apps - routes
 
+[?] Refactor cli apps - builder
+
 **0.5.0**
 
 [?] Implement webargs
