@@ -27,7 +27,7 @@
 
 **0.4.2**
 
-[?] Change MotherNature with python-dotenv
+[x] Change MotherNature with python-dotenv
 
 [?] Refactor core settings (including session & motor integration)
 
