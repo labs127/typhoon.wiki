@@ -29,7 +29,7 @@
 
 [x] Change MotherNature with python-dotenv
 
-[?] Refactor core settings (including session & motor integration)
+[x] Refactor core settings (including session & motor integration)
 
 [?] Refactor routes
 
