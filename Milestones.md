@@ -31,7 +31,7 @@
 
 [x] Refactor core settings (including session & motor integration)
 
-[?] Refactor routes
+[x] Refactor routes
 
 [?] Implement click.pocoo for cli apps
 
