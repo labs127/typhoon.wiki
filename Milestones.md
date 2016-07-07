@@ -33,7 +33,7 @@
 
 [x] Refactor routes
 
-[?] Implement click.pocoo for cli apps
+[x] Implement click.pocoo for cli apps
 
 [?] Refactor cli apps - routes
 
