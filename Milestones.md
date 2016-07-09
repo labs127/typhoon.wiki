@@ -35,9 +35,9 @@
 
 [x] Implement click.pocoo for cli apps
 
-[?] Refactor cli apps - routes
+[x] Refactor cli apps - routes
 
-[?] Refactor cli apps - builder
+[x] Refactor cli apps - builder
 
 **0.5.0**
 
