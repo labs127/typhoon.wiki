@@ -41,6 +41,8 @@
 
 **Released: July 17, 2016**
 
+***
+
 **0.5.0**
 
 [?] Implement webargs
