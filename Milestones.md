@@ -45,7 +45,7 @@
 
 **0.5.0**
 
-[?] Implement webargs
+[x] Implement webargs
 
 [?] Implement tornado.queues.Queue
 
