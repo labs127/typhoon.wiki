@@ -47,6 +47,6 @@
 
 [x] Implement webargs
 
-[?] Implement tornado.queues.Queue
+[x] Implement tornado.queues.Queue
 
 [?] Manage Custom Error Handling
