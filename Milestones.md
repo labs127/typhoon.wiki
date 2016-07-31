@@ -49,4 +49,10 @@
 
 [x] Implement tornado.queues.Queue
 
-[?] Manage Custom Error Handling
+***
+
+**0.5.1**
+
+[?] Improve core unit tests, make sure all core libraries tested
+
+[?] Create more core exceptions, make internal error handling more explicit
