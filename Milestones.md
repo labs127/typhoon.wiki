@@ -49,6 +49,8 @@
 
 [x] Implement tornado.queues.Queue
 
+[?] Implement group routing
+
 ***
 
 **0.5.1**
