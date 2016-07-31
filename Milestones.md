@@ -57,6 +57,8 @@
 
 [?] Create more core exceptions, make internal error handling more explicit
 
+***
+
 **0.6.0**
 
 [?] Implement Momoko, as alternative database library that support with Tornado
