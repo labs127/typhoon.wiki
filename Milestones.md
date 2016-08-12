@@ -51,6 +51,7 @@
 
 [?] Implement group routing
 
+[?] Implement PyYaml for advance configuration
 ***
 
 **0.5.1**
