@@ -72,3 +72,5 @@
 [?] Implement Makefile
 
 [?] Implement Dockerfile
+
+[?] Implement custom command line from apps
