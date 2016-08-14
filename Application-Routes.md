@@ -37,3 +37,18 @@ You can add optional argument as your route name to the fourth parameter, like t
 ```
 routes = [(r"/hello", MainHandler, "GET", "get_hello")]
 ```
+
+Router DSL & Grouping
+
+```python
+
+from core.router import Router
+
+# without grouping
+with Router(handler=MainHandler) as routes:
+    routes.register(r'/hello')
+
+# with grouping
+with Router(handler=MainHandler, grouping='/v1/') as routes:
+    routes.register(r'/hello')
+```
