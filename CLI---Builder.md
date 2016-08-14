@@ -2,8 +2,8 @@ Used to build your `app` skeleton structures.
 
 Command line :
 
-```
-python builder.py --app <YOURAPP>
+```cmd
+python typhoon.py core:builder --app <YOURAPP>
 ```
 
 example result :
