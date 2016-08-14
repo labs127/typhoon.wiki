@@ -3,7 +3,7 @@ Used to list of all registered routes from all apps.
 Command line :
 
 ```
-python routes.py list
+python typhoon.py core:routes
 ```
 
 example result :
