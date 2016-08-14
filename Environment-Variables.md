@@ -1,4 +1,4 @@
-Please look at more detail at `env.sample`.  Just use this file and add more environments such as:
+Please look at more detail at `env.sample`.  Just use this file and add more configuration such as:
 
 ```
 ENV_NAME=DEV
