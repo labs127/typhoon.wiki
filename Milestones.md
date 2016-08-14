@@ -49,7 +49,7 @@
 
 [x] Implement tornado.queues.Queue
 
-[?] Implement group routing
+[x] Implement group routing
 
 [?] Implement PyYaml for advance configuration
 ***
