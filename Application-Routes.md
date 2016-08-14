@@ -1,6 +1,7 @@
 Example routes from `HelloApp` : 
 
-```
+```python
+
 from core.base import BaseRequestHandler
 from core.container import Container
 
@@ -22,7 +23,7 @@ app = HelloApp()
 
 At this example, we can see how to manage our routes : 
 
-```
+```python
 routes = [(r"/hello", MainHandler, "GET")]
 ```
 
@@ -34,7 +35,7 @@ We need to set tupple that consist of:
 
 You can add optional argument as your route name to the fourth parameter, like this:
 
-```
+```python
 routes = [(r"/hello", MainHandler, "GET", "get_hello")]
 ```
 
