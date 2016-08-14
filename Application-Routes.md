@@ -31,12 +31,12 @@ We need to set tupple that consist of:
 
 1. Url pattern
 2. Handler object
-3. HTTP Method (GET, POST, PUT, DELETE)
+3. Route name (optional)
 
 You can add optional argument as your route name to the fourth parameter, like this:
 
 ```python
-routes = [(r"/hello", MainHandler, "GET", "get_hello")]
+routes = [(r"/hello", MainHandler, "get_hello")]
 ```
 
 Router DSL & Grouping
@@ -53,3 +53,5 @@ with Router(handler=MainHandler) as routes:
 with Router(handler=MainHandler, grouping='/v1/') as routes:
     routes.register(r'/hello')
 ```
+
+Current version, you still can't add route name if using router dsl.
