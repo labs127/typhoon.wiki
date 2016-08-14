@@ -8,8 +8,6 @@ Current _Typhoon_ folder structures:
 ├── assets
 ├── core
 │   └── exceptions
-├── helpers
-│   └── cli
 ├── images
 └── tests
     └── core
