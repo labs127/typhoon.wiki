@@ -51,7 +51,10 @@
 
 [x] Implement group routing
 
-[?] Implement PyYaml for advance configuration
+[x] Implement PyYaml for advance configuration
+
+**Released: Aug 14, 2016**
+
 ***
 
 **0.5.1**
