@@ -63,6 +63,8 @@
 
 [?] Create more core exceptions, make internal error handling more explicit
 
+[?] Clean up codebase from unused imports
+
 ***
 
 **0.6.0**
