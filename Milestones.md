@@ -65,6 +65,8 @@
 
 [?] Clean up codebase from unused imports
 
+[?] Add more source docs
+
 ***
 
 **0.6.0**
