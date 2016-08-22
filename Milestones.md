@@ -67,6 +67,8 @@
 
 [?] Add more source docs
 
+[?] Remove assets, images and helpers since we dont need them for now
+
 ***
 
 **0.6.0**
