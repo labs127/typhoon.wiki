@@ -69,6 +69,8 @@
 
 [?] Remove assets, images and helpers since we dont need them for now
 
+[?] Add root path to Application settings
+
 ***
 
 **0.6.0**
