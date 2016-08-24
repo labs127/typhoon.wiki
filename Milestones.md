@@ -65,11 +65,11 @@
 
 [?] Clean up codebase from unused imports
 
-[?] Add more source docs
+[x] Add more source docs
 
-[?] Remove assets, images and helpers since we dont need them for now
+[x] Remove assets, images and helpers since we dont need them for now
 
-[?] Add root path to Application settings
+[x] Add root path to Application settings
 
 ***
 
