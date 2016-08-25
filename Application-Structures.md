@@ -5,10 +5,8 @@ Current _Typhoon_ folder structures:
 ├── apps
 │   ├── hello
 │   └── ping
-├── assets
 ├── core
 │   └── exceptions
-├── images
 └── tests
     └── core
 ```
