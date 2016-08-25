@@ -59,11 +59,11 @@
 
 **0.5.1**
 
-[?] Improve core unit tests, make sure all core libraries tested
+[x] Improve core unit tests, make sure all core libraries tested
 
-[?] Create more core exceptions, make internal error handling more explicit
+[x] Create more core exceptions, make internal error handling more explicit
 
-[?] Clean up codebase from unused imports
+[x] Clean up codebase from unused imports
 
 [x] Add more source docs
 
