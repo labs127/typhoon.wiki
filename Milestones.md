@@ -71,6 +71,8 @@
 
 [x] Add root path to Application settings
 
+**Released: Aug 25, 2016**
+
 ***
 
 **0.6.0**
