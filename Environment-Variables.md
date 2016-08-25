@@ -37,6 +37,4 @@ PRODUCTION:
 **Note** : 
 
 - You need to copy `env.sample` to `.env` to run application.  Your `.env` file has been added to `.gitignore`
-- Since we are using `os.environ`, there is no need to create `.env` file in your production environment, just 
-set all needed variable using `export`, and your application still running.
 - We still need to put `env.yaml` to our repo history, this file used as main environment configuration
