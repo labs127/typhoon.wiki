@@ -8,6 +8,6 @@ Available options :
 
 - port : Set which port typhoon should listening to (default: 8080)
 - addr : Set which ip address typhoon should listening to (default: localhost)
-- env : Set which env file typhoon should be read
+- env : Set which env file typhoon should be read (default: .env)
 
 This command will run your application on port `8080` (default: `8080`)
