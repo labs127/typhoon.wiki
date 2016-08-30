@@ -1,4 +1,4 @@
-Please look at more detail at `env.sample`.  Just use this file and add more configuration such as:
+Please look at more detail at `env.sample`.  Just use this file and add more configuration *for spesific third party configuration key value* it means any configurations except for tornado main configurations, such as:
 
 ```
 ENV_NAME=DEV
@@ -13,7 +13,7 @@ SESSION_MEMCACHE_HOST="localhost"
 SESSION_MEMCACHE_PORT=11211
 ```
 
-Since version `0.5.0` , now we have specific environment yaml, `env.yaml`, used to manage any environment
+Since version `0.5.0` , now we have specific tornado configuration environment yaml, `env.yaml`, used to manage any tornaodi settings environment
 configuration based on used environment such as DEV, STAGING or PRODUCTION.
 
 ```yaml
@@ -33,8 +33,3 @@ PRODUCTION:
   STATIC_HASH_CACHE: !!bool true
   COMPRESS_RESPONSE: !!bool true
 ```
-
-**Note** : 
-
-- You need to copy `env.sample` to `.env` to run application.  Your `.env` file has been added to `.gitignore`
-- We still need to put `env.yaml` to our repo history, this file used as main environment configuration
