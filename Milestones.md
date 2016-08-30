@@ -77,8 +77,6 @@
 
 **0.6.0**
 
-[?] Implement Momoko, as alternative database library that support with Tornado
-
 [?] Implement Makefile
 
 [?] Implement Dockerfile
