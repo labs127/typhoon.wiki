@@ -13,8 +13,8 @@ Current _Typhoon_ folder structures:
 
 Put your apps in `apps` folder or just follow the `HelloApp` or `PingApp` as your guidance....and dont forget to use your imagination too :) .
 
-Register your routes inside your application container.  You must create your own container class that inherit from
-`Container` abstract class, and define your routes and name there.
+Register your routes inside your application container.  You must create your own container class that extend from
+`Container` abstract class, and define your routes, name, and also comamnds (if you need it) there.
 Register your application container into `Registry`  in `apps/registry.py`.
 
 There are no rules how to manage your `app`, but for basic idea i just provide two files inside your `app` folder, and these two files *must be* exists inside your `app` folder:
