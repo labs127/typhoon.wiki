@@ -82,3 +82,5 @@
 [x] Implement Dockerfile
 
 [x] Implement custom command line from apps
+
+**Released: Sep 4, 2016**
