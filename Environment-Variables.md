@@ -1,4 +1,4 @@
-Please look at more detail at `env.sample`.  Just use this file and add more configuration *for spesific third party configuration key value* it means any configurations except for tornado main configurations, such as:
+Please look at more detail at `env.sample`.  Just use this file and add more configuration *for spesific third party configuration key value*, it means any configurations except for tornado main configurations, such as:
 
 ```
 ENV_NAME=DEV
@@ -13,7 +13,7 @@ SESSION_MEMCACHE_HOST="localhost"
 SESSION_MEMCACHE_PORT=11211
 ```
 
-Since version `0.5.0` , now we have specific tornado configuration environment yaml, `env.yaml`, used to manage any tornaodi settings environment
+Since version `0.5.0` , now we have specific tornado configuration environment yaml, `env.yaml`, used to manage any tornado settings environment
 configuration based on used environment such as DEV, STAGING or PRODUCTION.
 
 ```yaml
