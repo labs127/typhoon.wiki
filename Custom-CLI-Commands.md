@@ -34,7 +34,7 @@ def cli():
     click.echo('hello world')
 ```
 
-If our apps doesn't need any custom cli commands, just return an empty list.
+> If our apps doesn't need any custom cli commands, just return an empty list.
 
 And if we run our commands : `python typhoon.py` , it will produce output like these : 
 
