@@ -77,7 +77,7 @@
 
 **0.6.0**
 
-[?] Implement Makefile
+[x] Implement Makefile
 
 [x] Implement Dockerfile
 
