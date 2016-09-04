@@ -36,6 +36,11 @@ def cli():
 
 > If our apps doesn't need any custom cli commands, just return an empty list.
 
+If we have registered our apps at `apps.registry` , our custom cli commands will auto loaded
+by `typhoon.py`.
+
+***
+
 And if we run our commands : `python typhoon.py` , it will produce output like these : 
 
 ```
