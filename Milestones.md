@@ -81,4 +81,4 @@
 
 [x] Implement Dockerfile
 
-[?] Implement custom command line from apps
+[x] Implement custom command line from apps
