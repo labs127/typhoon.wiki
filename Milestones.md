@@ -84,3 +84,17 @@
 [x] Implement custom command line from apps
 
 **Released: Sep 4, 2016**
+
+***
+
+**0.6.1**
+
+[?] Fix env file should can be empty
+
+[?] Move core test runner & configuration into tests/core
+
+***
+
+**0.7.0**
+
+[?] Implement docker-compose
