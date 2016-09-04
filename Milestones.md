@@ -91,8 +91,6 @@
 
 [?] Clean up process at main.py
 
-[?] Fix env file should can be empty
-
 [?] Move core test runner & configuration into tests/core
 
 ***
