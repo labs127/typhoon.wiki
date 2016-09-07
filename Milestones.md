@@ -91,7 +91,7 @@
 
 [?] Refactor main.py
 
-[?] Move core test runner & configuration into tests/core
+[x] Move core test runner & configuration into tests/core
 
 ***
 
