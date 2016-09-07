@@ -89,7 +89,7 @@
 
 **0.6.1**
 
-[?] Clean up process at main.py
+[?] Refactor main.py
 
 [?] Move core test runner & configuration into tests/core
 
