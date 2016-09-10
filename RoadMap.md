@@ -89,9 +89,11 @@
 
 **0.6.1**
 
-[?] Refactor main.py
+[x] Refactor main.py
 
 [x] Move core test runner & configuration into tests/core
+
+[?] Create session application example
 
 ***
 
