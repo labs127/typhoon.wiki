@@ -106,3 +106,5 @@
 [?] Rebuild session component
 
 [?] Rebuild motor component
+
+[?] Add route name for router dsl
