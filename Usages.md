@@ -13,7 +13,7 @@ This command will automatically setup your initial project using _Typhoon_ templ
 Just clone this repo :
 
 ```
-git clone https://github.com/hiraq/typhoon
+git clone https://github.com/labs127/typhoon
 ```
 
 Dont forget to use your [VirtualEnv](https://github.com/pypa/virtualenv) :
