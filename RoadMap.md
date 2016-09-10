@@ -99,7 +99,7 @@
 
 **0.7.0**
 
-[?] Implement docker-compose
+[x] Implement docker-compose
 
 [?] Create component base mechanism
 
