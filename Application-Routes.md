@@ -33,7 +33,7 @@ We need to set tupple that consist of:
 2. Handler object
 3. Route name (optional)
 
-You can add optional argument as your route name to the fourth parameter, like this:
+You can add optional argument as your route name to the third parameter, like this:
 
 ```python
 routes = [(r"/hello", MainHandler, "get_hello")]
