@@ -93,10 +93,10 @@
 
 [x] Move core test runner & configuration into tests/core
 
-[?] Create session application example
-
 ***
 
 **0.7.0**
 
 [?] Implement docker-compose
+
+[?] Rebuild session component
