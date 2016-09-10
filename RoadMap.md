@@ -93,6 +93,8 @@
 
 [x] Move core test runner & configuration into tests/core
 
+**Released: Sep 10, 2016**
+
 ***
 
 **0.7.0**
