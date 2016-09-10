@@ -3,7 +3,7 @@
 You need to install [Cookiecutter](https://github.com/audreyr/cookiecutter) before using this template project.
 
 ```
-cookiecutter https://github.com/hiraq/cookiecutter-typhoon
+cookiecutter https://github.com/labs127/cookiecutter-typhoon
 ```
 
 This command will automatically setup your initial project using _Typhoon_ template.
