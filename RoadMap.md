@@ -101,4 +101,8 @@
 
 [?] Implement docker-compose
 
+[?] Create component base mechanism
+
 [?] Rebuild session component
+
+[?] Rebuild motor component
